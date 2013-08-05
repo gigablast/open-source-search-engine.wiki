@@ -1,6 +1,6 @@
 Welcome to the open-source-search-engine wiki!
 
-
+Quick install instructions are [available](https://github.com/gigablast/open-source-search-engine/wiki/Install).
 ## Features
 *  Live demo at http://www.gigablast.com/
 *   Written in C/C++ for optimal performance.
